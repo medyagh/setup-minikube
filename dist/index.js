@@ -149654,6 +149654,7 @@ const installCrictl = () => none_driver_awaiter(void 0, void 0, void 0, function
 });
 const makeCniDirectoryReadable = () => none_driver_awaiter(void 0, void 0, void 0, function* () {
     // created by podman package with 700 root:root
+    yield (0,lib_exec.exec)('sudo', ['mkdir', '-p', '/etc/cni/net.d']);
     yield (0,lib_exec.exec)('sudo', ['chmod', '755', '/etc/cni/net.d']);
 });
 const installNoneDriverDeps = () => none_driver_awaiter(void 0, void 0, void 0, function* () {
