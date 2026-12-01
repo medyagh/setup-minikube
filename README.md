@@ -1,4 +1,4 @@
-# setup-minikube[![CI](https://github.com/medyagh/setup-minikube/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/medyagh/setup-minikube/actions/workflows/test.yml)
+# setup-minikube [![CI](https://github.com/medyagh/setup-minikube/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/medyagh/setup-minikube/actions/workflows/test.yml) [![Used by](https://dependents.info/medyagh/setup-minikube/badge?label=used%20by)](https://github.com/medyagh/setup-minikube/network/dependents)
 
 
 - build/deploy/test your application against a certified Kubernetes cluster in GitHub Actions.
