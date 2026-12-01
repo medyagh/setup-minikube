@@ -75,6 +75,7 @@ const installCrictl = async (): Promise<void> => {
 
 const makeCniDirectoryReadable = async (): Promise<void> => {
   // created by podman package with 700 root:root
+  await exec('sudo', ['mkdir', '-p', '/etc/cni/net.d'])
   await exec('sudo', ['chmod', '755', '/etc/cni/net.d'])
 }
 

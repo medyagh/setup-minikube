@@ -47,6 +47,7 @@ jobs:
             container_runtime: containerd
           - scenario: none-driver
             driver: none
+            container_runtime: docker
             start_args: --alsologtostderr
           - scenario: podman
             driver: podman
@@ -120,7 +121,7 @@ jobs:
       - name: Verify insecure registry configured
         if: matrix.scenario == 'insecure-registry'
         run: |
-          minikube ssh cat /lib/systemd/system/docker.service | grep 192.168.0.0/16
+          jq -e '(.InsecureRegistry // []) | index("192.168.0.0/16") != null' ~/.minikube/profiles/minikube/config.json
       - name: Verify feature gates enabled
         if: matrix.scenario == 'feature-gates'
         run: |
